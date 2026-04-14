@@ -1,50 +1,68 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version change: Initial -> 1.0.0
+- List of modified principles:
+    1. [PRINCIPLE_1_NAME] -> MVP-first delivery
+    2. [PRINCIPLE_2_NAME] -> Clear phase boundaries
+    3. [PRINCIPLE_3_NAME] -> Type safety and shared contracts
+    4. [PRINCIPLE_4_NAME] -> Testable acceptance criteria
+    5. [PRINCIPLE_5_NAME] -> Extension-backend separation
+    6. [PRINCIPLE_6_NAME] -> Resilience and recoverability
+    7. [PRINCIPLE_7_NAME] -> User experience consistency
+    8. [PRINCIPLE_8_NAME] -> Performance-conscious implementation
+    9. [PRINCIPLE_9_NAME] -> Replaceable integrations
+    10. [PRINCIPLE_10_NAME] -> Keep the codebase maintainable
+- Added sections: Core Principles, Governance
+- Removed sections: [SECTION_2_NAME], [SECTION_3_NAME] (merged into principles or governance)
+- Templates requiring updates:
+    - ✅ updated: .specify/templates/plan-template.md (Added Constitution Check gates)
+    - ✅ updated: .specify/templates/spec-template.md (Generic alignment verified)
+    - ✅ updated: .specify/templates/tasks-template.md (Generic alignment verified)
+- Follow-up TODOs: None
+-->
+
+# Webtoon Translator Extension Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### 1. MVP-first delivery
+Build the smallest working version first. Prefer simple solutions over scalable abstractions unless a decision would block future phases.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 2. Clear phase boundaries
+Each phase must implement only its approved scope. Do not add features from later phases unless required by the current phase.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### 3. Type safety and shared contracts
+All API requests, responses, and shared domain models must be typed and validated. Shared contracts must live in the shared package.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### 4. Testable acceptance criteria
+Every phase must define concrete acceptance criteria that can be verified locally.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### 5. Extension-backend separation
+Secrets, OCR providers, translation providers, and external service credentials must never be exposed in the browser extension. Provider calls must happen in the backend only.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### 6. Resilience and recoverability
+Failures must be visible to the user. Retries should be explicit and bounded. Partial failure handling is preferred over full silent failure.
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+### 7. User experience consistency
+The extension should keep reading flow simple: one preparation step, clear progress, clear ready state, clear retry state.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### 8. Performance-conscious implementation
+Do not load full episode processing data into memory when avoidable. Prefer chunked workflows and browser caching where practical.
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+### 9. Replaceable integrations
+External services such as OCR, translation, storage, and TTS must be wrapped behind small service interfaces so they can be replaced later.
+
+### 10. Keep the codebase maintainable
+Use consistent project structure, small modules, readable naming, and minimal dependencies. Avoid premature complexity.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+When requirements conflict, prioritize in this order:
+1. Security of secrets and provider access
+2. Correctness of shared contracts
+3. MVP simplicity
+4. User experience clarity
+5. Performance optimization
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+Amendments to this constitution require a version bump and updates to all dependent templates in `.specify/templates`.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-04-14 | **Last Amended**: 2026-04-14

@@ -31,7 +31,12 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- [ ] **MVP Check**: Does this plan focus only on the smallest working version? (Principle 1)
+- [ ] **Scope Check**: Does this plan strictly adhere to current phase boundaries? (Principle 2)
+- [ ] **Contract Check**: Are all new shared models and API endpoints defined in the shared package? (Principle 3)
+- [ ] **Security Check**: Are all provider integrations and secrets strictly backend-only? (Principle 5)
+- [ ] **Resilience Check**: Does the plan include explicit error visibility and retry strategies? (Principle 6)
+- [ ] **Integration Check**: Are external services (OCR/Translation/etc.) wrapped in replaceable interfaces? (Principle 9)
 
 ## Project Structure
 
