@@ -1,5 +1,5 @@
 {
-  "name": "@manhwa-downloader/shared",
+  "name": "@manhwa-lens/shared",
   "version": "0.0.1",
   "private": true,
   "type": "module",
@@ -8,5 +8,9 @@
     "test": "vitest run",
     "lint": "eslint src/**/*.ts",
     "format": "prettier --write src/**/*.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "vitest": "^0.34.0"
   }
 }

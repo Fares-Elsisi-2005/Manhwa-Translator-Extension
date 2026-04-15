@@ -1,15 +1,3 @@
-# @manhwa-downloader/extension
+# @manhwa-lens/extension
 
-Browser extension for the Manhwa Downloader.
-
-## Development
-
-```bash
-pnpm dev
-```
-
-## Build
-
-```bash
-pnpm build
-```
+Browser extension for Manhwa Lens.

@@ -1,15 +1,3 @@
-# @manhwa-downloader/api
+# @manhwa-lens/api
 
-Backend API for the Manhwa Downloader.
-
-## Development
-
-```bash
-pnpm dev
-```
-
-## Build
-
-```bash
-pnpm build
-```
+Backend API for Manhwa Lens.

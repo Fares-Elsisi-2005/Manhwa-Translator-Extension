@@ -1,7 +1,7 @@
 import Fastify from 'fastify';
 import cors from '@fastify/cors';
 import { z } from 'zod';
-import { SessionStatus } from '@manhwa-downloader/shared';
+import { SessionStatus } from '@manhwa-lens/shared';
 
 // Environment Schema
 const envSchema = z.object({

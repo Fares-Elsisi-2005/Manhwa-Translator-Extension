@@ -4,7 +4,7 @@
     "baseUrl": ".",
     "paths": {
       "*": ["src/*"],
-      "@shared/*": ["../../packages/shared/src/*"]
+      "@manhwa-lens/shared/*": ["../../packages/shared/src/*"]
     }
   },
   "include": ["src"]

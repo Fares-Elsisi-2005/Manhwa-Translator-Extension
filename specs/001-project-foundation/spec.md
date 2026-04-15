@@ -1,4 +1,4 @@
-# Feature Specification: Project Foundation
+# Feature Specification: Manhwa Lens Foundation
 
 **Feature Branch**: `001-project-foundation`
 **Created**: 2026-04-14

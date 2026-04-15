@@ -1,3 +1,3 @@
-# @manhwa-downloader/shared
+# @manhwa-lens/shared
 
-Shared types and utilities for the Manhwa Downloader.
+Shared types and utilities for Manhwa Lens.

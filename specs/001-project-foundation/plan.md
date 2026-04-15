@@ -1,4 +1,4 @@
-# Implementation Plan: Project Foundation
+# Implementation Plan: Manhwa Lens Foundation
 
 **Branch**: `001-project-foundation` | **Date**: 2026-04-15 | **Spec**: [specs/001-project-foundation/spec.md](specs/001-project-foundation/spec.md)
 **Input**: Feature specification for initializing the project monorepo and foundational structure.

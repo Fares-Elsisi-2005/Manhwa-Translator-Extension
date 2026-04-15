@@ -1,6 +1,6 @@
-# Manhwa Downloader Extension
+# Manhwa Lens: Instant Translator
 
-A browser extension to translate manhwa/webtoon images in real-time.
+A browser extension to translate manhwa and webtoon images in real-time while you read.
 
 ## Project Structure
 
@@ -25,8 +25,8 @@ A browser extension to translate manhwa/webtoon images in real-time.
    pnpm build
    ```
 
-## Documentation
+## Packages
 
-- [Extension Documentation](./apps/extension/README.md)
-- [API Documentation](./apps/api/README.md)
-- [Shared Package Documentation](./packages/shared/README.md)
+- [@manhwa-lens/extension](./apps/extension/README.md)
+- [@manhwa-lens/api](./apps/api/README.md)
+- [@manhwa-lens/shared](./packages/shared/README.md)
