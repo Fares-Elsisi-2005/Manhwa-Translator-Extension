@@ -1,0 +1,11 @@
+{
+  "extends": "../../packages/shared/tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "*": ["src/*"],
+      "@manhwa-lens/shared/*": ["../../packages/shared/src/*"]
+    }
+  },
+  "include": ["src"]
+}

@@ -1,0 +1,13 @@
+{
+  "extends": "../../packages/shared/tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "outDir": "dist",
+    "noEmit": false,
+    "paths": {
+      "@manhwa-lens/shared": ["../../packages/shared/src/index.ts"],
+      "@manhwa-lens/shared/*": ["../../packages/shared/src/*"]
+    }
+  },
+  "include": ["src"]
+}
